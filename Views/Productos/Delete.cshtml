@@ -1,0 +1,28 @@
+@model MiTiendaMVC.Models.Producto
+
+@{
+    ViewData["Title"] = "Eliminar Producto";
+}
+
+<h1>Eliminar Producto</h1>
+
+<h3>¿Está seguro de que desea eliminar esto?</h3>
+
+<div>
+    <dl class="row">
+        <dt class="col-sm-2">@Html.DisplayNameFor(m => m.Nombre)</dt>
+        <dd class="col-sm-10">@Html.DisplayFor(m => m.Nombre)</dd>
+        <dt class="col-sm-2">@Html.DisplayNameFor(m => m.Descripcion)</dt>
+        <dd class="col-sm-10">@Html.DisplayFor(m => m.Descripcion)</dd>
+        <dt class="col-sm-2">@Html.DisplayNameFor(m => m.Precio)</dt>
+        <dd class="col-sm-10">@Html.DisplayFor(m => m.Precio)</dd>
+        <dt class="col-sm-2">@Html.DisplayNameFor(m => m.Stock)</dt>
+        <dd class="col-sm-10">@Html.DisplayFor(m => m.Stock)</dd>
+    </dl>
+
+    <form asp-action="Delete">
+        <input type="hidden" asp-for="Id" />
+        <input type="submit" value="Eliminar" class="btn btn-danger" />
+        <a asp-action="Index">Volver a la lista</a>
+    </form>
+</div>
